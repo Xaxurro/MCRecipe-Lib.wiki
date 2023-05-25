@@ -11,7 +11,7 @@ This class represent a single recipe for an [Item](#Item)
 | Method | Description |
 |--------|-------------|
 |`Recipe.build(File json)`|Returns the Recipe of the MC JSON file|
-|`Recipe.build(File[] jsons)`|Returns List<Recipe> of the JSON files|
+|`Recipe.build(File[] jsons)`|Returns List\<Recipe> of the JSON files|
 |`Recipe.build(File json, ObjectMapper om)`|Same as `Recipe.build(File json)`|
 
 ## Attributes
