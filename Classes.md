@@ -45,6 +45,7 @@ Has 21 possible values:
 ---
 # Item
 ## Overview
-This class represents the output of a [Recipe](#Recipe)
+This class represents the output of a [Recipe](#Recipe) and ~~Despite the name~~ a Block or Item in Minecraft
 
 ## Attributes
+### Name
