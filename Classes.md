@@ -1,2 +1,2 @@
-- [[Recipe Class|Recipe]]
-- [[Item Class|Item]]
+- [[Recipe|Recipe Class]]
+- [[Item|Item Class]]
