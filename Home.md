@@ -3,5 +3,4 @@
 A library to modify / read Minecraft Java Edition Recipes
 
 # WARNING
-THE CODE IS SHIT, PLEASE FORGIVE ME FOR THE QUALITY OF THIS CODE, IS MY FIRST "LIBRARY" D:
-# WARNING
+This code has very questionable structure decisions
