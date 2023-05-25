@@ -7,6 +7,13 @@
 ## Overview
 This class represent a single recipe for an [Item](#Item)
 
+## Build Methods
+| Method | Description |
+|--------|-------------|
+|`Recipe.build(File json)`|Returns the Recipe of the MC JSON file|
+|`Recipe.build(File[] jsons)`|Returns the Recipes of the JSON files|
+|`Recipe.build(File json, ObjectMapper om)`|Same as `Recipe.build(File json)`|
+
 ## Attributes
 ### Type
 Has 21 possible values:
