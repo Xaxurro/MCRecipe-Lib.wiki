@@ -1,6 +1,7 @@
 # List of classes
-- [Recipe](#Recipe)
-- [Item](#Item)
+- [MCRecipe](#MCRecipe)
+ - [MCRecipeShaped](#MCRecipeShaped)
+- [MCItem](#MCItem)
 
 
 # Recipe
@@ -42,10 +43,26 @@ Has 21 possible values:
 | `minecraft:crafting_special_shulkerboxcoloring` | Recipe to dye Shulker Boxes                                                                                                             | Dying a Shulker Box red                             |
 | `minecraft:crafting_special_tippedarrow`        | Recipe to craft tipped arrows to keep the potion effects                                                                                | Speed Lingering Potion surrounded by arrows         |
 
+## Item
+The output item from the Recipe
+
+## Count
+The count of `Item` from the output of the Recipe
+
+## MCRecipeShaped
+This is a subclass for [MCRecipes](#MCRecipes) which is for recipes that are `minecraft:crafting_shaped`
+
+### Attributes
+#### Pattern
+The pattern of the Recipe
+
+#### Keys
+The Item of each symbol in the `Pattern`
+
 ---
 # Item
 ## Overview
-This class represents the output of a [Recipe](#Recipe) and ~~Despite the name~~ a Block or Item in Minecraft
+This class represents the output of a [MCRecipe](#MCRecipe) and ~~Despite the name~~ a Block or Item in Minecraft
 
 ## Attributes
 ### Name
