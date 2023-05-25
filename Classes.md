@@ -5,7 +5,7 @@
 
 # Recipe
 ## Overview
-This class represent a single recipe for an [[Item|Item Class]]
+This class represent a single recipe for an [Item](#Item)
 
 ## Attributes
 ### Type
