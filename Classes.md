@@ -34,3 +34,10 @@ Has 21 possible values:
 | `minecraft:crafting_special_shielddecoration`   | Recipe to add a banner to a shield                                                                                                      | Adding a banner to a shield                         |
 | `minecraft:crafting_special_shulkerboxcoloring` | Recipe to dye Shulker Boxes                                                                                                             | Dying a Shulker Box red                             |
 | `minecraft:crafting_special_tippedarrow`        | Recipe to craft tipped arrows to keep the potion effects                                                                                | Speed Lingering Potion surrounded by arrows         |
+
+---
+# Item
+## Overview
+This class represents the output of a [[Recipe|Recipe Class]]
+
+## Attributes
