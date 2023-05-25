@@ -38,6 +38,6 @@ Has 21 possible values:
 ---
 # Item
 ## Overview
-This class represents the output of a [[Recipe|Recipe Class]]
+This class represents the output of a [Recipe](#Recipe)
 
 ## Attributes
