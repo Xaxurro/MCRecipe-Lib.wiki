@@ -17,7 +17,7 @@ This class represent a single recipe for an [Item](#Item)
 
 ## Attributes
 ### Type
-Has 21 possible values listed [here](https://minecraft.fandom.com/wiki/Recipe#List_of_recipe_types)
+Has 21 possible values listed [here](https://minecraft.fandom.com/wiki/Recipe)
 
 
 
